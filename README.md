@@ -85,7 +85,7 @@ This project is useful for students who are confused about their career choices 
 
 ## 👩‍💻 Author
 
-Developed by [Your Name]
+Developed by Mahi
 
 ---
 
